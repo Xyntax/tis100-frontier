@@ -9,20 +9,22 @@ def dominates(a, b):
     )
 
 
+def fills_placeholder(item, old):
+    return (
+        old["sha256"] is None
+        and item["sha256"] is not None
+        and old["category"] == item["category"]
+        and old["score"] == item["score"]
+    )
+
+
 def frontier(entries):
     active = []
     for item in entries:
         if "disqualified" in item:
             continue
         if any(
-            dominates(old, item)
-            and (
-                old["sha256"]
-                or not item["sha256"]
-                or old["category"] != item["category"]
-                or old["score"] != item["score"]
-            )
-            for old in active
+            dominates(old, item) and not fills_placeholder(item, old) for old in active
         ):
             continue
         active = [old for old in active if not dominates(item, old)]

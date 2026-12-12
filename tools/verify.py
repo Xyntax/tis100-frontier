@@ -19,23 +19,22 @@ def probe(file):
 def evaluate(board, results):
     active = [e for e in board["entries"] if e["active"]]
     accepted = accept(board, results)
-    return [
-        dict(
-            result=e,
-            accepted=e in accepted,
-            dominated_by=[]
-            if e in accepted
-            else [o["id"] for o in active if dominates(o, e)],
-            competitors=[]
-            if e in accepted
-            else [
-                {key: o[key] for key in ("score", "file", "category")}
-                for o in active
-                if dominates(o, e)
-            ],
+    decisions = []
+    for result in results:
+        won = result in accepted
+        rivals = [] if won else [e for e in active if dominates(e, result)]
+        decisions.append(
+            dict(
+                result=result,
+                accepted=won,
+                dominated_by=[e["id"] for e in rivals],
+                competitors=[
+                    {key: e[key] for key in ("score", "file", "category")}
+                    for e in rivals
+                ],
+            )
         )
-        for e in results
-    ]
+    return decisions
 
 
 def report(decisions, url=""):
