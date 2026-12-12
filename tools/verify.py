@@ -26,6 +26,9 @@ def evaluate(board, results):
             dominated_by=[]
             if e in accepted
             else [o["id"] for o in active if dominates(o, e)],
+            competitors=[] if e in accepted else [
+                {key:o[key] for key in ("score","file","category")} for o in active if dominates(o,e)
+            ],
         )
         for e in results
     ]
@@ -47,9 +50,11 @@ def report(decisions, url=""):
         if r["first_failure"] is not None:
             lines.append(f"First failing seed {r['first_failure']}.")
         if item["dominated_by"]:
-            lines.append(
-                "Dominated or tied by IDs " + ", ".join(map(str, item["dominated_by"]))
-            )
+            lines.append("Dominated or tied by")
+            for number,other in zip(item["dominated_by"],item["competitors"]):
+                score="/".join(map(str,other["score"]))
+                label=f"[{score}]({url}{other['file']})" if other["file"] else score+" (score only)"
+                lines.append(f"- {label} · {other['category']} · ID {number}")
         elif not item["accepted"]:
             lines.append("Previously disqualified.")
     return (
