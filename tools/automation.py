@@ -29,10 +29,10 @@ def read_pr(number):
     if pr["state"] != "open" or pr["base"]["ref"] != "main":
         return None
     head = pr["head"]["sha"]
-    files = gh(path + "/files?per_page=2")
+    files = gh(path + "/files?per_page=100")
     if (
         not any(f["filename"].startswith("submissions/") for f in files)
-        and pr["changed_files"] <= 2
+        and pr["changed_files"] <= 100
     ):
         return None
     snapshot = dict(
