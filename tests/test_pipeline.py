@@ -23,8 +23,15 @@ class Pipeline(unittest.TestCase):
 
     def test_dominating_solution_link(self):
         from tools.verify import report
-        board=dict(entries=[])
-        a=dict(puzzle="10981",score=[84,5,9],category="normal",sha256="abc",receipt={"ran":0,"first_failure":None})
-        evaluate(board,[a])
-        decisions=evaluate(board,[dict(a,score=[85,5,9])])
-        self.assertIn("[84/5/9](solutions/10981/10981.84-5-9.txt)",report(decisions))
+
+        board = dict(entries=[])
+        a = dict(
+            puzzle="10981",
+            score=[84, 5, 9],
+            category="normal",
+            sha256="abc",
+            receipt={"ran": 0, "first_failure": None},
+        )
+        evaluate(board, [a])
+        decisions = evaluate(board, [dict(a, score=[85, 5, 9])])
+        self.assertIn("[84/5/9](solutions/10981/10981.84-5-9.txt)", report(decisions))

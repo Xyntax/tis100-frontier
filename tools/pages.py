@@ -84,7 +84,7 @@ def render(board):
             )
             minima = [min(e["score"][i] for e in rows) for i in range(3)]
             for e in rows:
-                axes = {i for i,n in enumerate(e["score"]) if n==minima[i]}
+                axes = {i for i, n in enumerate(e["score"]) if n == minima[i]}
                 cells = [
                     link(e, "../", axes),
                     *(escape(e.get(k, "")) for k in ("method", "model", "ancestry")),
