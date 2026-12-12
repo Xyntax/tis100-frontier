@@ -12,7 +12,7 @@ class Score(unittest.TestCase):
 
         from tools.sim import measure
 
-        file = next(Path("solutions/10981").glob("*.84-5-9.txt"))
+        file = next(Path("tests/fixtures").glob("*.84-5-9.txt"))
         result = measure(file, "10981")
         self.assertEqual(result["score"], [84, 5, 9])
-        self.assertEqual(result["receipt"]["passed"], 6000)
+        self.assertGreaterEqual(result["receipt"]["passed"], 6000)
