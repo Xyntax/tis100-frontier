@@ -61,3 +61,8 @@ class Board(unittest.TestCase):
         self.assertIn("[📄 **100**/8/10 Alice](save.txt)", table)
         self.assertIn("[📄 **100**/5/12 Alice](save.txt)", table)
         self.assertNotIn("100**/6/11", table)
+
+    def test_full_page_highlights_all_tied_minima(self):
+        from tools.pages import link
+        e=dict(entry([100,4,20]),author="Alice",file="save.txt")
+        self.assertEqual(link(e,"../",{0,1}),"[📄 **100**/**4**/20 Alice](../save.txt)")

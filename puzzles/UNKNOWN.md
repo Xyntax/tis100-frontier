@@ -6,7 +6,7 @@
 
 | Cycles / nodes / instructions and author | Method | Model | Ancestry | ID |
 |---|---|---|---|---|
-| [📄 215/9/84 Brian142857/LongingForRest/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.215-9-84.txt) | ai |  |  | 732 |
+| [📄 **215**/9/84 Brian142857/LongingForRest/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.215-9-84.txt) | ai |  |  | 732 |
 | [📄 217/9/83 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.217-9-83.txt) | ai |  |  | 733 |
 | [📄 235/9/74 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.235-9-74.txt) |  |  |  | 738 |
 | [📄 236/9/71 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.236-9-71.txt) |  |  |  | 739 |
@@ -30,30 +30,30 @@
 | [📄 308/7/43 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.308-7-43.txt) |  |  |  | 775 |
 | [📄 310/7/42 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.310-7-42.txt) |  |  |  | 776 |
 | [📄 316/6/49 easone](../solutions/UNKNOWN/UNKNOWN.316-6-49.txt) |  |  |  | 783 |
-| [📄 317/4/54 jpgrossman](../solutions/UNKNOWN/UNKNOWN.317-4-54.txt) |  |  |  | 784 |
-| [📄 318/4/46 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.318-4-46.txt) |  |  |  | 785 |
+| [📄 317/**4**/54 jpgrossman](../solutions/UNKNOWN/UNKNOWN.317-4-54.txt) |  |  |  | 784 |
+| [📄 318/**4**/46 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.318-4-46.txt) |  |  |  | 785 |
 | [📄 319/7/41 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.319-7-41.txt) |  |  |  | 786 |
-| [📄 325/4/45 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.325-4-45.txt) |  |  |  | 787 |
-| [📄 326/4/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.326-4-44.txt) |  |  |  | 788 |
-| [📄 334/4/39 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.334-4-39.txt) |  |  |  | 789 |
-| [📄 345/4/38 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.345-4-38.txt) |  |  |  | 790 |
-| [📄 348/4/37 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.348-4-37.txt) |  |  |  | 791 |
-| [📄 354/4/36 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.354-4-36.txt) |  |  |  | 792 |
-| [📄 360/4/35 easone](../solutions/UNKNOWN/UNKNOWN.360-4-35.txt) |  |  |  | 793 |
-| [📄 371/4/34 easone](../solutions/UNKNOWN/UNKNOWN.371-4-34.txt) |  |  |  | 794 |
-| [📄 380/4/32 easone](../solutions/UNKNOWN/UNKNOWN.380-4-32.txt) |  |  |  | 795 |
-| [📄 394/4/31 easone](../solutions/UNKNOWN/UNKNOWN.394-4-31.txt) |  |  |  | 796 |
-| [📄 508/4/29 Hersmunch](../solutions/UNKNOWN/UNKNOWN.508-4-29.txt) |  |  |  | 800 |
-| [📄 540/4/27 Hersmunch](../solutions/UNKNOWN/UNKNOWN.540-4-27.txt) |  |  |  | 803 |
+| [📄 325/**4**/45 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.325-4-45.txt) |  |  |  | 787 |
+| [📄 326/**4**/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.326-4-44.txt) |  |  |  | 788 |
+| [📄 334/**4**/39 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.334-4-39.txt) |  |  |  | 789 |
+| [📄 345/**4**/38 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.345-4-38.txt) |  |  |  | 790 |
+| [📄 348/**4**/37 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.348-4-37.txt) |  |  |  | 791 |
+| [📄 354/**4**/36 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.354-4-36.txt) |  |  |  | 792 |
+| [📄 360/**4**/35 easone](../solutions/UNKNOWN/UNKNOWN.360-4-35.txt) |  |  |  | 793 |
+| [📄 371/**4**/34 easone](../solutions/UNKNOWN/UNKNOWN.371-4-34.txt) |  |  |  | 794 |
+| [📄 380/**4**/32 easone](../solutions/UNKNOWN/UNKNOWN.380-4-32.txt) |  |  |  | 795 |
+| [📄 394/**4**/31 easone](../solutions/UNKNOWN/UNKNOWN.394-4-31.txt) |  |  |  | 796 |
+| [📄 508/**4**/29 Hersmunch](../solutions/UNKNOWN/UNKNOWN.508-4-29.txt) |  |  |  | 800 |
+| [📄 540/**4**/27 Hersmunch](../solutions/UNKNOWN/UNKNOWN.540-4-27.txt) |  |  |  | 803 |
 | [📄 600/6/26 LongingForRest](../solutions/UNKNOWN/UNKNOWN.600-6-26.txt) |  |  |  | 805 |
-| [📄 624/4/26 Brian142857](../solutions/UNKNOWN/UNKNOWN.624-4-26.txt) |  |  |  | 806 |
-| [📄 649/4/25 Hersmunch](../solutions/UNKNOWN/UNKNOWN.649-4-25.txt) |  |  |  | 807 |
+| [📄 624/**4**/26 Brian142857](../solutions/UNKNOWN/UNKNOWN.624-4-26.txt) |  |  |  | 806 |
+| [📄 649/**4**/**25** Hersmunch](../solutions/UNKNOWN/UNKNOWN.649-4-25.txt) |  |  |  | 807 |
 
 ## Cheat (/c)
 
 | Cycles / nodes / instructions and author | Method | Model | Ancestry | ID |
 |---|---|---|---|---|
-| [📄 195/9/76 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.195-9-76-c.txt) | ai |  |  | 728 |
+| [📄 **195**/9/76 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.195-9-76-c.txt) | ai |  |  | 728 |
 | [📄 199/9/74 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.199-9-74-c.txt) |  |  |  | 729 |
 | [📄 200/9/71 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.200-9-71-c.txt) |  |  |  | 730 |
 | [📄 202/9/69 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.202-9-69-c.txt) |  |  |  | 731 |
@@ -79,17 +79,17 @@
 | [📄 287/7/37 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.287-7-37-c.txt) |  |  |  | 764 |
 | [📄 301/5/40 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.301-5-40-c.txt) |  |  |  | 770 |
 | [📄 303/5/39 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.303-5-39-c.txt) |  |  |  | 772 |
-| [📄 311/4/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.311-4-44-c.txt) |  |  |  | 777 |
+| [📄 311/**4**/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.311-4-44-c.txt) |  |  |  | 777 |
 | [📄 312/5/38 LongingForRest](../solutions/UNKNOWN/UNKNOWN.312-5-38-c.txt) |  |  |  | 778 |
 | [📄 313/5/34 LongingForRest](../solutions/UNKNOWN/UNKNOWN.313-5-34-c.txt) |  |  |  | 779 |
-| [📄 314/4/42 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.314-4-42-c.txt) |  |  |  | 780 |
-| [📄 315/4/41 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.315-4-41-c.txt) |  |  |  | 781 |
-| [📄 316/4/36 LongingForRest](../solutions/UNKNOWN/UNKNOWN.316-4-36-c.txt) |  |  |  | 782 |
+| [📄 314/**4**/42 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.314-4-42-c.txt) |  |  |  | 780 |
+| [📄 315/**4**/41 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.315-4-41-c.txt) |  |  |  | 781 |
+| [📄 316/**4**/36 LongingForRest](../solutions/UNKNOWN/UNKNOWN.316-4-36-c.txt) |  |  |  | 782 |
 | [📄 461/5/28 LongingForRest](../solutions/UNKNOWN/UNKNOWN.461-5-28-c.txt) |  |  |  | 797 |
 | [📄 462/5/27 LongingForRest](../solutions/UNKNOWN/UNKNOWN.462-5-27-c.txt) |  |  |  | 798 |
 | [📄 467/5/26 LongingForRest](../solutions/UNKNOWN/UNKNOWN.467-5-26-c.txt) |  |  |  | 799 |
-| [📄 535/4/26 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.535-4-26-c.txt) |  |  |  | 801 |
+| [📄 535/**4**/26 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.535-4-26-c.txt) |  |  |  | 801 |
 | [📄 536/5/24 LongingForRest](../solutions/UNKNOWN/UNKNOWN.536-5-24-c.txt) |  |  |  | 802 |
-| [📄 544/4/25 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.544-4-25-c.txt) |  |  |  | 804 |
-| [📄 789/5/23 LongingForRest](../solutions/UNKNOWN/UNKNOWN.789-5-23-c.txt) |  |  |  | 808 |
-| [📄 794/4/24 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.794-4-24-c.txt) |  |  |  | 809 |
+| [📄 544/**4**/25 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.544-4-25-c.txt) |  |  |  | 804 |
+| [📄 789/5/**23** LongingForRest](../solutions/UNKNOWN/UNKNOWN.789-5-23-c.txt) |  |  |  | 808 |
+| [📄 794/**4**/24 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.794-4-24-c.txt) |  |  |  | 809 |

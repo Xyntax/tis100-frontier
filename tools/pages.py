@@ -10,8 +10,8 @@ def escape(text):
     return re.sub(r"([\\|\[\]*_`~])", r"\\\1", html.escape(text)).replace("@", "&#64;")
 
 
-def link(e, prefix, axis=None):
-    values = [f"**{n}**" if i == axis else str(n) for i, n in enumerate(e["score"])]
+def link(e, prefix, axes):
+    values = [f"**{n}**" if i in axes else str(n) for i, n in enumerate(e["score"])]
     label = "/".join(values) + " " + escape(e["author"])
     if not e["file"]:
         return label + " (score only)"
@@ -39,7 +39,7 @@ def summary(entries, prefix):
         rows = [e for e in entries if e["puzzle"] == p]
         cells = [f"[{name}]({prefix}puzzles/{p}.md)"]
         for i in range(3):
-            cells.append("<br>".join(link(e, prefix, i) for e in highlights(rows, i)))
+            cells.append("<br>".join(link(e, prefix, {i}) for e in highlights(rows, i)))
         lines.append("| " + " | ".join(cells) + " |")
     return "\n".join(lines)
 
@@ -82,9 +82,11 @@ def render(board):
                     "|---|---|---|---|---|",
                 ]
             )
+            minima = [min(e["score"][i] for e in rows) for i in range(3)]
             for e in rows:
+                axes = {i for i,n in enumerate(e["score"]) if n==minima[i]}
                 cells = [
-                    link(e, "../"),
+                    link(e, "../", axes),
                     *(escape(e.get(k, "")) for k in ("method", "model", "ancestry")),
                     str(e["id"]),
                 ]
