@@ -19549,8 +19549,8 @@
         "upstream_score": "1165/9/82"
       },
       "id": 678,
-      "active": true,
-      "file": "solutions/70601/70601.1165-9-82.txt"
+      "active": false,
+      "file": "archive/678.txt"
     },
     {
       "puzzle": "70601",
@@ -23355,10 +23355,40 @@
       "id": 809,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.794-4-24-c.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1165,
+        9,
+        81
+      ],
+      "category": "normal",
+      "sha256": "f87f74aa2d2a58011085ff090e3575714044fbcfc05d0d535df1441d64f91d0f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1620277880..1620282879"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "author": "LongingForRest/easone/Hersmunch/Astra-6.2",
+      "method": "ai",
+      "source": {
+        "revision": "c4024d15bdd4d6600175f88b35b96078cbb9b9ab",
+        "upstream_score": "1165/9/81"
+      },
+      "id": 810,
+      "active": true,
+      "file": "solutions/70601/70601.1165-9-81.txt"
     }
   ],
   "upstream": {
-    "revision": "f9c6fb582b14853a4415f0b0a07f60b8b146dd64",
-    "tree": "610282bc10bfe4f142251ed59c384b2b8dd2a1c2"
+    "revision": "c4024d15bdd4d6600175f88b35b96078cbb9b9ab",
+    "tree": "240e3a392980f587b1209464cc1df329ec5836bd"
   }
 }
