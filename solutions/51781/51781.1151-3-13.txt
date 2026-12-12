@@ -1,0 +1,46 @@
+@0
+
+
+@1
+
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+MOV ACC DOWN
+SUB 279
+
+L:
+ MOV 0 DOWN
+ ADD 20
+ JLZ L
+ MOV -1 DOWN
+
+@6
+
+
+@7
+
+
+@8
+MOV ACC RIGHT
+
+NEG
+SUB 299
+
+L:
+MOV 3 RIGHT
+ADD 20
+JLZ L
+
+@9
+MOV ANY DOWN
+
+@10

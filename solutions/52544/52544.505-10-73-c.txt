@@ -1,0 +1,98 @@
+@0
+   MOV DOWN ANY
+   NOP
+   MOV 17 LAST
+   MOV 4 LAST
+   NOP
+   MOV 2 LAST
+   NOP
+   MOV LAST NIL
+   MOV LAST NIL
+   MOV LAST NIL
+   MOV LAST NIL
+
+@1
+MOV ANY ANY
+
+@2
+   SUB DOWN
+   JGZ S
+
+   MOV LEFT ACC
+S: MOV ACC  DOWN
+
+@3
+   MOV 95 ACC
+>: SUB 1
+   JGZ >
+   MOV 8 UP
+   JRO UP
+
+@4
+   MOV -1 ACC
+   MOV UP RIGHT
+   MOV -11 DOWN
+   MOV UP DOWN
+   ADD UP
+G: MOV -4 RIGHT
+   SUB  1
+   MOV  0 DOWN
+   MOV -9 DOWN
+   JGZ G
+
+E: MOV -12 RIGHT
+
+@5
+   MOV LAST ANY
+
+   MOV LEFT ACC
+   MOV ACC DOWN
+   MOV UP DOWN
+   MOV -1 UP
+   MOV 3 DOWN
+   MOV LEFT RIGHT
+   MOV ACC DOWN
+   MOV UP DOWN
+   MOV -1 UP
+   MOV 3 DOWN
+   JRO LEFT
+
+@6
+   MOV 161 ACC
+>: MOV LEFT NIL
+   SUB 20
+   JGZ >
+<: ADD 1
+   JLZ <
+   MOV 5 DOWN
+
+@7
+
+
+@8
+   MOV 5 RIGHT
+   JEZ E
+   MOV 9 ACC
+   SUB UP
+S: MOV  3 RIGHT
+   JRO ACC
+E: MOV  3 LAST
+   MOV  0 LAST
+   MOV  0 LAST
+   MOV  3 ANY
+   MOV  3 RIGHT
+   MOV  3 RIGHT
+   MOV -1 RIGHT
+   JRO UP
+
+@9
+   MOV ANY,DOWN
+
+@10
+   ADD 3
+&: MOV 3 LEFT
+M: MOV ACC LEFT
+   JGZ D
+   JMP M
+D: MOV -3 ACC
+   MOV UP LEFT

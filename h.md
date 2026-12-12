@@ -1,0 +1,29 @@
+# Hardcoded (/h)
+
+[Leaderboard](README.md)
+
+| Puzzle | Cycles | Nodes | Instructions |
+|---|---|---|---|
+| [SELF-TEST DIAGNOSTIC](puzzles/00150.md) |  |  |  |
+| [SIGNAL AMPLIFIER](puzzles/10981.md) |  |  |  |
+| [DIFFERENTIAL CONVERTER](puzzles/20176.md) |  |  |  |
+| [SIGNAL COMPARATOR](puzzles/21340.md) |  |  |  |
+| [SIGNAL MULTIPLEXER](puzzles/22280.md) |  |  |  |
+| [SEQUENCE GENERATOR](puzzles/30647.md) | [📄 **84**/8/53 Hersmunch/12345ieee](solutions/30647/30647.84-8-53-h.txt) | [📄 84/**8**/53 Hersmunch/12345ieee](solutions/30647/30647.84-8-53-h.txt) | [📄 84/8/**53** Hersmunch/12345ieee](solutions/30647/30647.84-8-53-h.txt) |
+| [SEQUENCE COUNTER](puzzles/31904.md) | [📄 **32**/10/84 Hersmunch](solutions/31904/31904.32-10-84-h.txt) | [📄 32/**10**/84 Hersmunch](solutions/31904/31904.32-10-84-h.txt)<br>[📄 37/**10**/82 Hersmunch](solutions/31904/31904.37-10-82-h.txt) | [📄 37/10/**82** Hersmunch](solutions/31904/31904.37-10-82-h.txt) |
+| [SIGNAL EDGE DETECTOR](puzzles/32050.md) | [📄 **80**/9/91 biggiemac42/Hersmunch](solutions/32050/32050.80-9-91-h.txt)<br>[📄 **80**/10/90 biggiemac42/Hersmunch](solutions/32050/32050.80-10-90-h.txt) | [📄 85/**8**/42 LongingForRest](solutions/32050/32050.85-8-42-h.txt) | [📄 85/8/**42** LongingForRest](solutions/32050/32050.85-8-42-h.txt) |
+| [INTERRUPT HANDLER](puzzles/33762.md) |  |  |  |
+| [SIGNAL PATTERN DETECTOR](puzzles/40196.md) | [📄 **116**/4/46 easone/LongingForRest](solutions/40196/40196.116-4-46-h.txt) | [📄 116/**4**/46 easone/LongingForRest](solutions/40196/40196.116-4-46-h.txt) | [📄 116/4/**46** easone/LongingForRest](solutions/40196/40196.116-4-46-h.txt) |
+| [SEQUENCE PEAK DETECTOR](puzzles/41427.md) | [📄 **27**/10/85 biggiemac42/LongingForRest](solutions/41427/41427.27-10-85-h.txt) | [📄 30/**8**/91 LongingForRest](solutions/41427/41427.30-8-91-h.txt)<br>[📄 39/**8**/77 LongingForRest](solutions/41427/41427.39-8-77-h.txt)<br>[📄 32/**8**/81 LongingForRest](solutions/41427/41427.32-8-81-h.txt) | [📄 39/8/**77** LongingForRest](solutions/41427/41427.39-8-77-h.txt) |
+| [SEQUENCE REVERSER](puzzles/42656.md) | [📄 **155**/7/61 Amitai/LongingForRest](solutions/42656/42656.155-7-61-h.txt)<br>[📄 **155**/9/59 Amitai/LongingForRest](solutions/42656/42656.155-9-59-h.txt) | [📄 155/**7**/61 Amitai/LongingForRest](solutions/42656/42656.155-7-61-h.txt)<br>[📄 168/**7**/53 Amitai/LongingForRest](solutions/42656/42656.168-7-53-h.txt)<br>[📄 162/**7**/54 Amitai/LongingForRest](solutions/42656/42656.162-7-54-h.txt) | [📄 168/7/**53** Amitai/LongingForRest](solutions/42656/42656.168-7-53-h.txt) |
+| [SIGNAL MULTIPLIER](puzzles/43786.md) |  |  |  |
+| [IMAGE TEST PATTERN 1](puzzles/50370.md) |  |  |  |
+| [IMAGE TEST PATTERN 2](puzzles/51781.md) |  |  |  |
+| [EXPOSURE MASK VIEWER](puzzles/52544.md) |  |  |  |
+| [HISTOGRAM VIEWER](puzzles/53897.md) |  |  |  |
+| [SIGNAL WINDOW FILTER](puzzles/60099.md) |  |  |  |
+| [SIGNAL DIVIDER](puzzles/61212.md) |  |  |  |
+| [SEQUENCE INDEXER](puzzles/62711.md) |  |  |  |
+| [SEQUENCE SORTER](puzzles/63534.md) |  |  |  |
+| [STORED IMAGE DECODER](puzzles/70601.md) |  |  |  |
+| [UNKNOWN](puzzles/UNKNOWN.md) |  |  |  |

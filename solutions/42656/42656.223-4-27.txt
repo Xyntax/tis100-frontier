@@ -1,0 +1,56 @@
+@0
+
+
+@1
+S: MOV UP   ACC
+   MOV ACC  DOWN
+   JNZ S
+
+   MOV DOWN NIL
+
+N: MOV ACC  RIGHT
+   MOV UP   ACC
+   JNZ N
+
+E: MOV NIL DOWN
+
+@2
+
+
+@3
+
+
+@4
+S: MOV UP    ACC
+   JNZ N
+
+E: MOV RIGHT UP
+   MOV UP    RIGHT
+   JMP S
+
+N: MOV ACC   DOWN
+
+@5
+   MOV 0 LEFT
+   MOV DOWN DOWN
+   MOV LEFT NIL
+
+N: MOV UP   ACC
+   MOV ACC  DOWN
+   JNZ N
+
+@6
+
+
+@7
+   MOV NIL  UP
+
+S: MOV ANY ACC
+   MOV ACC  DOWN
+   JNZ S
+
+N: MOV UP   ACC
+   MOV ACC  DOWN
+   JNZ N
+
+@8

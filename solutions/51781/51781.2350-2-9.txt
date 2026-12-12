@@ -1,0 +1,42 @@
+@0
+#INSTRUCT OPTIMAL
+
+@1
+
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+MOV 3 DOWN
+MOV 0 DOWN
+
+@6
+
+
+@7
+
+
+@8
+
+
+@9
+#X
+MOV 0 DOWN
+#Y
+MOV ACC DOWN
+SUB 619
+L:
+ MOV UP DOWN
+ ADD 20
+ JLZ L
+MOV -1 DOWN
+
+@10
+

@@ -1,0 +1,48 @@
+@0
+
+
+@1
+MOV UP ACC
+MOV ACC LAST
+MOV ACC ANY
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+SUB UP
+MOV ACC DOWN
+MOV UP ACC
+SWP
+
+@6
+
+
+@7
+
+
+@8
+MOV UP ACC
+JGZ POS
+  NEG
+POS:
+MOV ACC RIGHT
+
+@9
+MOV -10 ACC
+ADD LEFT
+JLZ A
+G: MOV 1 DOWN
+   MOV -9 ACC
+   ADD LEFT
+   JGZ G
+A:
+  MOV 0 DOWN
+
+@10

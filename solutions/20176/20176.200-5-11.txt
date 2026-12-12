@@ -1,0 +1,38 @@
+@0
+
+
+@1
+MOV UP ACC
+SUB RIGHT
+MOV ACC DOWN
+
+@2
+MOV ANY LEFT
+
+@3
+
+
+@4
+
+
+@5
+MOV ANY DOWN
+
+@6
+
+
+@7
+
+
+@8
+MOV UP ACC
+MOV ACC RIGHT
+MOV ACC DOWN
+
+@9
+MOV 0 ACC
+SUB LEFT
+MOV ACC DOWN
+
+@10
+
