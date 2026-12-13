@@ -24897,6 +24897,42 @@
       "id": 852,
       "active": true,
       "file": "solutions/33762/33762.120-11-138.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        180,
+        9,
+        83
+      ],
+      "category": "normal",
+      "sha256": "5c2cfce950d5f25241391a045fc853cb6d613252fb131c24e8f3295b7ca7ebfa",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2091429221..2091434220"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch / LongingForRest / Astra 6.2",
+      "method": "ai",
+      "model": "gpt-6.2-astra",
+      "ancestry": "Cold-start sink variant of the local 180-cycle counted relay, from the 183/8/62 family.",
+      "based_on": [
+        309
+      ],
+      "source": {
+        "pr": 44,
+        "head": "242cd55be6da9328694561bf98fae033bc5f631d",
+        "submitter": "gregbartell"
+      },
+      "id": 853,
+      "active": true,
+      "file": "solutions/42656/42656.180-9-83.txt"
     }
   ],
   "upstream": {
