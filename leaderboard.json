@@ -14497,8 +14497,8 @@
         "upstream_score": "275/7/20"
       },
       "id": 504,
-      "active": true,
-      "file": "solutions/60099/60099.275-7-20.txt"
+      "active": false,
+      "file": "archive/504.txt"
     },
     {
       "puzzle": "60099",
@@ -25068,6 +25068,39 @@
       "id": 857,
       "active": true,
       "file": "solutions/60099/60099.276-5-21.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        240,
+        6,
+        20
+      ],
+      "category": "normal",
+      "sha256": "24d1a7cb7b86314679d979fe2e36b6668a15531c990ec736b137949f70fabd88",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "145703383..145708382"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Rolling sums with stack feedback. Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander and _Fluff_.",
+      "source": {
+        "pr": 49,
+        "head": "4fe05f22ae4e65fc1437a445e2605d7083af1ce4",
+        "submitter": "gregbartell"
+      },
+      "id": 858,
+      "active": true,
+      "file": "solutions/60099/60099.240-6-20.txt"
     }
   ],
   "upstream": {
