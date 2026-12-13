@@ -23488,8 +23488,8 @@
         "submitter": "gregbartell"
       },
       "id": 813,
-      "active": true,
-      "file": "solutions/63534/63534.433-9-128.txt",
+      "active": false,
+      "file": "archive/813.txt",
       "based_on": [
         622
       ]
@@ -23849,8 +23849,8 @@
         "submitter": "gregbartell"
       },
       "id": 823,
-      "active": true,
-      "file": "solutions/63534/63534.432-9-130.txt",
+      "active": false,
+      "file": "archive/823.txt",
       "based_on": [
         813
       ]
@@ -24281,8 +24281,8 @@
         "submitter": "gregbartell"
       },
       "id": 835,
-      "active": true,
-      "file": "solutions/63534/63534.419-9-131.txt",
+      "active": false,
+      "file": "archive/835.txt",
       "based_on": [
         823
       ]
@@ -25246,6 +25246,42 @@
       "id": 862,
       "active": true,
       "file": "solutions/62711/62711.322-8-103.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        419,
+        9,
+        120
+      ],
+      "category": "normal",
+      "sha256": "fbe52ffd714ce22b44c29e569255ce51a6168cd8964036db8b523028824010c9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "77194437..77199436"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Derived through the local 419/9/122 constant-padding program. Reclaims two instructions.",
+      "based_on": [
+        835
+      ],
+      "source": {
+        "pr": 54,
+        "head": "f1a6e50e593749a82a5b3f118214b888b71f73a0",
+        "submitter": "gregbartell"
+      },
+      "id": 863,
+      "active": true,
+      "file": "solutions/63534/63534.419-9-120.txt"
     }
   ],
   "upstream": {
