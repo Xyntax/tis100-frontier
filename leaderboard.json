@@ -23452,8 +23452,8 @@
         "submitter": "gregbartell"
       },
       "id": 812,
-      "active": true,
-      "file": "solutions/33762/33762.120-11-139.txt",
+      "active": false,
+      "file": "archive/812.txt",
       "based_on": [
         202
       ]
@@ -24861,6 +24861,42 @@
       "id": 851,
       "active": true,
       "file": "solutions/31904/31904.209-5-12.txt"
+    },
+    {
+      "puzzle": "33762",
+      "score": [
+        120,
+        11,
+        138
+      ],
+      "category": "normal",
+      "sha256": "67aa40338d53c473379a63972eaaa0db1c007d7e27c605a5cbe975daffc182ec",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "354334507..354339506"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LowLevel- / Astra 6.2 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Saves one instruction at node 9 by changing the startup sequence of 120/11/139.",
+      "based_on": [
+        812
+      ],
+      "source": {
+        "pr": 43,
+        "head": "5155c93cc6baa43fd69619d33d039681a572f561",
+        "submitter": "gregbartell"
+      },
+      "id": 852,
+      "active": true,
+      "file": "solutions/33762/33762.120-11-138.txt"
     }
   ],
   "upstream": {
