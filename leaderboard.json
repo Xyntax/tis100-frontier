@@ -25035,6 +25035,39 @@
       "id": 856,
       "active": true,
       "file": "solutions/52544/52544.510-11-143.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        276,
+        5,
+        21
+      ],
+      "category": "normal",
+      "sha256": "2cf2d5f1cfccca0904b44a1ed374fe26b8a7991108c59e4e919bf8b9b483c6eb",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1589505342..1589510341"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Named-port difference recurrence. Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander and _Fluff_.",
+      "source": {
+        "pr": 48,
+        "head": "bf32f502e86e1c33bfa7e4078e29c58f23fac168",
+        "submitter": "gregbartell"
+      },
+      "id": 857,
+      "active": true,
+      "file": "solutions/60099/60099.276-5-21.txt"
     }
   ],
   "upstream": {
