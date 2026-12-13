@@ -25282,6 +25282,44 @@
       "id": 863,
       "active": true,
       "file": "solutions/63534/63534.419-9-120.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        249,
+        8,
+        61
+      ],
+      "category": "normal",
+      "sha256": "86b5ee9f5f3a08f36d7a4cc17f3c7b00b91ea15653746117205a77e582d6f594",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "862747058..862752057"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Brian142857 / LongingForRest / Hersmunch / easone / Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Alternating branching quantizers. Uses the generator's minimum initial run length of two.",
+      "based_on": [
+        748,
+        795,
+        796
+      ],
+      "source": {
+        "pr": 55,
+        "head": "67f559d56c405d6b62a0fa510943a5aa1fad4b65",
+        "submitter": "gregbartell"
+      },
+      "id": 864,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.249-8-61.txt"
     }
   ],
   "upstream": {
