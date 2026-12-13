@@ -24682,6 +24682,42 @@
       "id": 846,
       "active": true,
       "file": "solutions/62711/62711.254-9-121.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1125,
+        11,
+        148
+      ],
+      "category": "normal",
+      "sha256": "4ef57a247c732bb229414aa5e42f745cb25b4a8f420ff6da6a162e4dfb07a305",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1071810918..1071815917"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Based on 53897.1201-11-130 by PocketLint2012, Hersmunch. Local predecessor 53897.1126-11-140. Local base third-height-first.",
+      "based_on": [
+        461
+      ],
+      "source": {
+        "pr": 39,
+        "head": "6726e2fcde8b57c6c48a024579648a5131a3202b",
+        "submitter": "gregbartell"
+      },
+      "id": 847,
+      "active": true,
+      "file": "solutions/53897/53897.1125-11-148.txt"
     }
   ],
   "upstream": {
