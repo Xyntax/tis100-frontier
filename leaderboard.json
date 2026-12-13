@@ -25138,6 +25138,42 @@
       "id": 859,
       "active": true,
       "file": "solutions/61212/61212.1190-7-63.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        325,
+        8,
+        102
+      ],
+      "category": "normal",
+      "sha256": "28dc240d4a31974448166bdc61361d293c38bb048ed127481090b5984aa526b9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2009311719..2009316718"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "trevdak / Hersmunch / Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Paired register banks with collector instructions reused during loading.",
+      "based_on": [
+        577
+      ],
+      "source": {
+        "pr": 51,
+        "head": "af7cbb651fbdf288706219054f99de066c284c5c",
+        "submitter": "gregbartell"
+      },
+      "id": 860,
+      "active": true,
+      "file": "solutions/62711/62711.325-8-102.txt"
     }
   ],
   "upstream": {
