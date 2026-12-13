@@ -14319,8 +14319,8 @@
         "upstream_score": "3372/4/14"
       },
       "id": 498,
-      "active": true,
-      "file": "solutions/53897/53897.3372-4-14.txt"
+      "active": false,
+      "file": "archive/498.txt"
     },
     {
       "puzzle": "60099",
@@ -24755,6 +24755,42 @@
       "id": 848,
       "active": true,
       "file": "solutions/31904/31904.266-4-12.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        3035,
+        4,
+        14
+      ],
+      "category": "normal",
+      "sha256": "a1efcd66278302a3f81f5f732909bba21329d696b468c586c6010bfb4f42efe6",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "585227258..585232257"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LongingForRest / Sol 6.1",
+      "method": "ai",
+      "model": "gpt-6.1-sol",
+      "ancestry": "Positive-height renderer using relay feedback to advance X at column boundaries.",
+      "based_on": [
+        498
+      ],
+      "source": {
+        "pr": 40,
+        "head": "6e124953efa2ca72510020f43f2f7ce71765f569",
+        "submitter": "gregbartell"
+      },
+      "id": 849,
+      "active": true,
+      "file": "solutions/53897/53897.3035-4-14.txt"
     }
   ],
   "upstream": {
