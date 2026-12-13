@@ -10561,8 +10561,8 @@
         "upstream_score": "208/8/71"
       },
       "id": 364,
-      "active": true,
-      "file": "solutions/43786/43786.208-8-71.txt"
+      "active": false,
+      "file": "archive/364.txt"
     },
     {
       "puzzle": "43786",
@@ -24966,6 +24966,39 @@
       "id": 854,
       "active": true,
       "file": "solutions/43786/43786.215-8-70.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        206,
+        8,
+        71
+      ],
+      "category": "normal",
+      "sha256": "ace94345a5502a3c5c0a63e391e00cbe55baf0d5ad5ace57292c2e39e00a135f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1706174103..1706179102"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Reversed arithmetic table on the right lane. Architectural reference 198/8/73 by PocketLint2012, Hersmunch and easone.",
+      "source": {
+        "pr": 46,
+        "head": "fe94ad3abeaabb4886204c55098c288e449dd677",
+        "submitter": "gregbartell"
+      },
+      "id": 855,
+      "active": true,
+      "file": "solutions/43786/43786.206-8-71.txt"
     }
   ],
   "upstream": {
