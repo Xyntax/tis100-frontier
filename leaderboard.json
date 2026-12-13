@@ -2180,8 +2180,8 @@
         "upstream_score": "287/6/14"
       },
       "id": 75,
-      "active": true,
-      "file": "solutions/22280/22280.287-6-14.txt"
+      "active": false,
+      "file": "archive/75.txt"
     },
     {
       "puzzle": "30647",
@@ -24791,6 +24791,39 @@
       "id": 849,
       "active": true,
       "file": "solutions/53897/53897.3035-4-14.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        266,
+        6,
+        14
+      ],
+      "category": "normal",
+      "sha256": "b26d70d3ef20930a9c3e1f1afb48e5d03cf4a85dd45839b1822e46ace485e892",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1070909828..1070914827"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Sol 6.1",
+      "method": "ai",
+      "model": "gpt-6.1-sol",
+      "ancestry": "Separate ports distinguish padding from zero. Architectural references include 239/7/14 by LongingForRest and Hersmunch, and 287/6/14 by LongingForRest.",
+      "source": {
+        "pr": 41,
+        "head": "f126289313c09412cd9ce3e0977d82df8de194b4",
+        "submitter": "gregbartell"
+      },
+      "id": 850,
+      "active": true,
+      "file": "solutions/22280/22280.266-6-14.txt"
     }
   ],
   "upstream": {
