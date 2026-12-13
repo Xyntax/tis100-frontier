@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 
 from .sim import MAX_SIZE, digest
-from .storage import load, save
+from .storage import load, manifest, save
 from .submission import metadata, submission_file
 from .verify import evaluate, probe, report
 
@@ -39,13 +39,12 @@ def read_pr(number):
         head=head,
         body=digest((pr["body"] or "").encode()),
         user=pr["user"]["login"],
-        user_id=pr["user"]["id"],
     )
     try:
         if pr["changed_files"] != 1:
             raise ValueError("Submit one new save per PR.")
         f = submission_file(files)
-        snapshot["metadata"] = metadata(pr["body"] or "", snapshot["user"])
+        snapshot["metadata"] = metadata(pr["body"] or "", manifest()["entries"])
         tree = gh(f"git/trees/{head}?recursive=1")
         if tree["truncated"] or not any(
             e["path"] == f["filename"]
@@ -102,15 +101,9 @@ def land(number):
     if accepted:
         saves[digest(data)] = data
         save(board, saves)
-        user = snapshot["user"]
         title = f"feat: accept submission #{number}"
-        trailer = f"Co-authored-by: {user} <{snapshot['user_id']}+{user}@users.noreply.github.com>"
         subprocess.run(["git", "add", "-A"], check=True)
-        subprocess.run(
-            ["git", "commit", "-F", "-"],
-            input=f"{title}\n\n{trailer}\n".encode(),
-            check=True,
-        )
+        subprocess.run(["git", "commit", "-m", title], check=True)
         if read_pr(number) != current:
             return
         subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)

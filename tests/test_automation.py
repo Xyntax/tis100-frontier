@@ -27,7 +27,7 @@ class Landing(unittest.TestCase):
                     state="open",
                     base={"ref": "main"},
                     head={"sha": "head"},
-                    body=LICENSE.replace("[ ]", "[x]"),
+                    body=LICENSE.replace("[ ]", "[x]") + "\nCredits: Pat",
                     user=dict(login="tester", id=1),
                     changed_files=1,
                 )
@@ -91,5 +91,7 @@ class Landing(unittest.TestCase):
             self.assertEqual(git("rev-parse", "origin/main"), git("rev-parse", "HEAD"))
             entry = json.loads((root / "leaderboard.json").read_text())["entries"][0]
             self.assertEqual((root / entry["file"]).read_bytes(), data)
-            self.assertEqual(entry["author"], "tester")
+            self.assertEqual(entry["credits"], "Pat")
+            self.assertEqual(entry["source"]["submitter"], "tester")
+            self.assertNotIn("Co-authored-by", git("log", "-1", "--format=%B"))
             self.assertEqual(calls[-1], ("pulls/1", dict(state="closed")))

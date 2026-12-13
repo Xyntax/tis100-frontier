@@ -55,7 +55,7 @@ class Board(unittest.TestCase):
 
         rows = []
         for score in [[100, 4, 20], [100, 8, 10], [100, 5, 12], [100, 6, 11]]:
-            rows.append(dict(entry(score), author="Alice", file="save.txt"))
+            rows.append(dict(entry(score), credits="Alice", file="save.txt"))
         table = summary(rows, "")
         self.assertIn("[📄 **100**/4/20 Alice](save.txt)", table)
         self.assertIn("[📄 **100**/8/10 Alice](save.txt)", table)
@@ -65,7 +65,7 @@ class Board(unittest.TestCase):
     def test_full_page_highlights_all_tied_minima(self):
         from tools.pages import link
 
-        e = dict(entry([100, 4, 20]), author="Alice", file="save.txt")
+        e = dict(entry([100, 4, 20]), credits="Alice", file="save.txt")
         self.assertEqual(
             link(e, "../", {0, 1}), "[📄 **100**/**4**/20 Alice](../save.txt)"
         )

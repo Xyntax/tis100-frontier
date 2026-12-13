@@ -19,3 +19,16 @@ class Inventory(unittest.TestCase):
             self.assertEqual(bool(e["file"]), bool(e["receipt"]))
             if e["file"]:
                 self.assertIn(e["sha256"], saves)
+
+    def test_credit_schema(self):
+        board, _ = load()
+        self.assertEqual(board["schema_version"], 2)
+        for e in board["entries"]:
+            self.assertTrue(e["credits"].strip())
+            self.assertNotIn("author", e)
+            if "pr" in e["source"]:
+                self.assertTrue(e["source"]["submitter"])
+            for ref in e.get("based_on", []):
+                if isinstance(ref, int):
+                    self.assertLess(ref, e["id"])
+                    self.assertGreater(ref, 0)

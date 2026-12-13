@@ -8,19 +8,19 @@ LICENSE = "- [x] I agree to license this solution under the MIT License."
 class Submission(unittest.TestCase):
     def test_metadata(self):
         self.assertEqual(
-            metadata(LICENSE + "\nMethod: ai\nModel: Astra\n---\nAny: note", "Greg"),
-            dict(author="Greg", method="ai", model="Astra"),
+            metadata(LICENSE + "\nMethod: ai\nModel: Astra\n---\nAny: note", []),
+            dict(credits="Astra", method="ai", model="Astra"),
         )
         for body in [
             "",
             LICENSE.replace("[x]", "[ ]"),
             LICENSE + "\nFake: abc",
-            LICENSE + "\nAuthor: " + "a" * 101,
+            LICENSE + "\nCredits: " + "a" * 501,
             LICENSE + "\nMethod: bot",
             LICENSE + "\nModel: a\nModel: x",
         ]:
             with self.assertRaises(ValueError):
-                metadata(body, "Greg")
+                metadata(body, [])
 
     def test_diff(self):
         from tools.submission import submission_file

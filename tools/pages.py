@@ -12,7 +12,7 @@ def escape(text):
 
 def link(e, prefix, axes):
     values = [f"**{n}**" if i in axes else str(n) for i, n in enumerate(e["score"])]
-    label = "/".join(values) + " " + escape(e["author"])
+    label = "/".join(values) + " " + escape(e["credits"])
     if not e["file"]:
         return label + " (score only)"
     return f"[📄 {label}]({prefix}{e['file']})"
@@ -44,7 +44,32 @@ def summary(entries, prefix):
     return "\n".join(lines)
 
 
+def base_links(entry, by_id):
+    links = []
+    for ref in entry.get("based_on", []):
+        if isinstance(ref, int):
+            base = by_id[ref]
+            score = "/".join(map(str, base["score"]))
+            if base["file"]:
+                links.append(f"[{score}](../{base['file']})")
+            else:
+                links.append(f"{score} (score only)")
+        else:
+            score = ref.rsplit("/", 1)[1].split(".")[1].replace("-", "/")
+            links.append(f"[{score}]({ref})")
+    return "<br>".join(links)
+
+
+def submitted_by(entry):
+    source = entry["source"]
+    if "pr" not in source:
+        return ""
+    url = f"https://github.com/gregbartell/tis100-frontier/pull/{source['pr']}"
+    return f"[{escape(source['submitter'])}]({url})"
+
+
 def render(board):
+    by_id = {e["id"]: e for e in board["entries"]}
     active = [e for e in board["entries"] if e["active"]]
     groups = {k: [e for e in active if e["category"] == k] for k in CATEGORIES}
     titles = {"normal": "Normal", "c": "Cheat (/c)", "h": "Hardcoded (/h)"}
@@ -78,8 +103,8 @@ def render(board):
                     "",
                     f"## {titles[cat]}",
                     "",
-                    "| Cycles / nodes / instructions and author | Method | Model | Ancestry | ID |",
-                    "|---|---|---|---|---|",
+                    "| Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |",
+                    "|---|---|---|---|---|---|---|",
                 ]
             )
             minima = [min(e["score"][i] for e in rows) for i in range(3)]
@@ -87,7 +112,11 @@ def render(board):
                 axes = {i for i, n in enumerate(e["score"]) if n == minima[i]}
                 cells = [
                     link(e, "../", axes),
-                    *(escape(e.get(k, "")) for k in ("method", "model", "ancestry")),
+                    escape(e.get("method", "")),
+                    escape(e.get("model", "")),
+                    base_links(e, by_id),
+                    escape(e.get("ancestry", "")),
+                    submitted_by(e),
                     str(e["id"]),
                 ]
                 lines.append("| " + " | ".join(cells) + " |")

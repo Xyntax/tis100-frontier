@@ -5,6 +5,7 @@ import tempfile
 from pathlib import Path
 
 from .sim import MAX_SIZE, digest
+from .storage import manifest
 from .submission import metadata
 
 
@@ -59,7 +60,7 @@ def main():
         if not args.form:
             parser.error("Supply --form to publish.")
         body = args.form.read_text()
-        metadata(body, "submitter")
+        metadata(body, manifest()["entries"])
         owner = subprocess.check_output(
             ["gh", "api", "user", "--jq", ".login"], text=True
         ).strip()

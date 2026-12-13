@@ -7,12 +7,17 @@
 
 The bot detects the puzzle and checks [every frontier the program qualifies for](docs/scoring.md). It commits accepted saves under canonical filenames, labels the PR **accepted**, and closes it. The submission branch stays separate from the leaderboard history.
 
-## Optional fields
+## Give credit
 
-- **Author** defaults to your GitHub login. Use up to 100 characters.
+Fill in **Credits** or **Model**. GitHub records the submitter separately. If you upload someone else's work, credit the people and models that created it.
+
+- **Credits** lists contributors separated by `/`. Include yourself if you contributed to the solution. Use up to 500 characters.
 - **Method** accepts `human`, `ai`, `hybrid`, or `other`.
-- **Model** names a model or tool in up to 100 characters.
-- **Ancestry** credits a base program or contributors in up to 200 characters.
+- **Model** names the model or tool that produced this version in up to 100 characters. The leaderboard adds it to the credits.
+- **Based on** links to predecessors. Enter comma-separated entry IDs from the puzzle page, including archived IDs if needed. The leaderboard carries their credits forward and removes duplicates. For an upstream save missing here, paste its GitHub file URL pinned to a full commit and include its contributors in Credits. Use up to 500 characters.
+- **Ancestry** describes other sources or intermediate versions in up to 200 characters.
+
+For example, if a model improved entry 361, enter `361` under Based on and the model name under Model. Leave Credits blank unless there are additional contributors. For an independent solution, leave Based on blank.
 
 Keep each value on one line. Put any explanation below the horizontal rule. The save itself should contain only game content.
 

@@ -12,7 +12,7 @@ The [pinned simulator](../simulator.sha) must parse the save in strict mode and 
 | Cheat (/c) | Above 5% but below 100% | /c and /h |
 | Hardcoded (/h) | At most 5% | /h |
 
-The simulator assigns the category. Achievement flags have no effect. An equal score wins across categories in the order shown. Within a category, the first accepted score wins. A verified save may fill an identical score-only entry. Its author receives program credit and the original score remains in history.
+The simulator assigns the category. Achievement flags have no effect. An equal score wins across categories in the order shown. Within a category, the first accepted score wins. A verified save may fill an identical score-only entry. The verified program carries its own credits and the original score remains in history.
 
 We run seeds 0 through 999, [reported counterexamples](../regressions.json) and 5,000 fresh consecutive seeds together. Image Test Patterns 1 and 2 use fixed tests only. Exposure Mask Viewer skips invalid seeds. Receipts give the actual counts. A sample cannot prove correctness on every input.
 

@@ -8,9 +8,9 @@ MAP = "TIS_100_SEGMENT_MAP"
 URL = "https://github.com/zachtronics-leaderboards/tis100-leaderboard"
 
 
-def attribution(author):
-    result = dict(author=author)
-    if re.search(r"\b(astra|gemini|sol|neon)\b", author, re.I):
+def attribution(credits):
+    result = dict(credits=credits)
+    if re.search(r"\b(astra|gemini|sol|neon)\b", credits, re.I):
         result["method"] = "ai"
     return result
 
@@ -35,10 +35,11 @@ def sync(board, saves, repo, work, verify=measure):
     for p in PUZZLES:
         base = f"{MAP}/{p}/"
         for line in git("show", "HEAD:" + base + "solutions.psv").decode().splitlines():
-            raw, author, *_ = line.split("|")
+            raw, credits, *_ = line.split("|")
             if (
                 not re.fullmatch(r"\d+/\d+/\d+(?:/a?[ch]|/a)?", raw)
-                or not author.isprintable()
+                or not credits.strip()
+                or not credits.isprintable()
             ):
                 raise ValueError("Invalid upstream row")
             name = p + "." + raw.replace("/", "-") + ".txt"
@@ -69,7 +70,7 @@ def sync(board, saves, repo, work, verify=measure):
                     puzzle=p, score=score, category=category, sha256=None, receipt=None
                 )
             entry.update(
-                attribution(author), source=dict(revision=revision, upstream_score=raw)
+                attribution(credits), source=dict(revision=revision, upstream_score=raw)
             )
             candidates.append(entry)
     accept(board, candidates)

@@ -16,4 +16,4 @@ The daily Frontier workflow checks the upstream campaign tree. Use its sync disp
 
 Enable Actions and the accepted label. The Frontier workflow serializes changes to main. Its read-only job uses trusted code from main and runs the simulator in a networkless container with only the executable and save mounted. The publishing job checks the base commit, PR metadata, file and head again. A failed push or stale base requires a fresh run. Reopen or edit the PR to retry.
 
-Before public use, configure main protection to prevent force pushes and deletions while retaining permission for the workflow to push canonical commits. Run the test dispatch and test a fork submission. Never check out a contributor branch in a privileged job.
+Keep force pushes and deletion disabled on main and allow the workflow to push canonical commits. The public repository requires an active Actions event policy for `.github/workflows/frontier.yml` allowing `pull_request_target`, `schedule` and `workflow_dispatch`. Never check out a contributor branch in a privileged job.

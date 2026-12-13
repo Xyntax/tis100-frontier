@@ -6,8 +6,12 @@ from .sim import ROOT, digest
 MANIFEST = ROOT / "leaderboard.json"
 
 
+def manifest():
+    return json.loads(MANIFEST.read_text())
+
+
 def load():
-    board = json.loads(MANIFEST.read_text())
+    board = manifest()
     saves = {}
     for e in board["entries"]:
         if e["file"]:
@@ -27,7 +31,7 @@ def save(board, saves):
                 raise ValueError("Invalid hash")
             paths[ROOT / e["file"]] = data
     if MANIFEST.exists():
-        for old in json.loads(MANIFEST.read_text())["entries"]:
+        for old in manifest()["entries"]:
             if old["file"] and ROOT / old["file"] not in paths:
                 (ROOT / old["file"]).unlink()
     for file, data in paths.items():

@@ -1,11 +1,12 @@
 import re
 
+from .credits import attribution
 from .sim import ROOT
 
 LICENSE = (ROOT / ".github/pull_request_template.md").read_text().splitlines()[0]
 
 
-def metadata(body, user):
+def metadata(body, entries):
     fields = {}
     confirmed = False
     for line in body.splitlines():
@@ -25,19 +26,19 @@ def metadata(body, user):
         value = value.strip()
         if (
             not sep
-            or key not in ("author", "method", "model", "ancestry")
+            or key not in ("credits", "method", "model", "based on", "ancestry")
             or key in fields
         ):
             raise ValueError("Unexpected or duplicate field. Use the PR template.")
-        if not value.isprintable() or len(value) > (200 if key == "ancestry" else 100):
+        limit = {"credits": 500, "based on": 500, "ancestry": 200}.get(key, 100)
+        if not value.isprintable() or len(value) > limit:
             raise ValueError("Invalid or oversized " + key)
         fields[key] = value
     if not confirmed:
         raise ValueError("Check the MIT license box.")
     if fields.get("method") not in (None, "", "human", "ai", "hybrid", "other"):
         raise ValueError("Use human, ai, hybrid or other for Method.")
-    fields["author"] = fields.get("author") or user
-    return {k: v for k, v in fields.items() if v}
+    return attribution({k: v for k, v in fields.items() if v}, entries)
 
 
 def submission_file(files):

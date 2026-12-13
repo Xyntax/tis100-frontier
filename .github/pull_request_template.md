@@ -1,8 +1,9 @@
 - [ ] I agree to license this solution under the MIT License.
 
-Author:
+Credits:
 Method:
 Model:
+Based on:
 Ancestry:
 
 ---

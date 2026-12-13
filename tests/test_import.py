@@ -12,5 +12,5 @@ class Attribution(unittest.TestCase):
             "A/Neon",
             "Bob/gpt-6-astra",
         ):
-            self.assertEqual(attribution(name), dict(author=name, method="ai"))
-        self.assertEqual(attribution("Solo"), dict(author="Solo"))
+            self.assertEqual(attribution(name), dict(credits=name, method="ai"))
+        self.assertEqual(attribution("Solo"), dict(credits="Solo"))
