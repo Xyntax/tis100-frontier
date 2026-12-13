@@ -23846,6 +23846,39 @@
       "id": 824,
       "active": true,
       "file": "solutions/41427/41427.167-9-79.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        165,
+        9,
+        86
+      ],
+      "category": "normal",
+      "sha256": "c039cec3ea447ce6b48b964af935a597ddb6620d1a498c2c84785b3f04e7af74",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "18225179..18230178"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "author": "gregbartell",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.167-9-79.",
+      "source": {
+        "pr": 16,
+        "head": "3f22e47633c40c2b0b005c385c82caeaffd5afcb",
+        "submitter": "gregbartell"
+      },
+      "id": 825,
+      "active": true,
+      "file": "solutions/41427/41427.165-9-86.txt"
     }
   ],
   "upstream": {
