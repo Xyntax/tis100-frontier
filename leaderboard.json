@@ -18620,8 +18620,8 @@
         "upstream_score": "1298/4/35"
       },
       "id": 646,
-      "active": true,
-      "file": "solutions/63534/63534.1298-4-35.txt"
+      "active": false,
+      "file": "archive/646.txt"
     },
     {
       "puzzle": "63534",
@@ -18649,8 +18649,8 @@
         "upstream_score": "1304/4/34"
       },
       "id": 647,
-      "active": true,
-      "file": "solutions/63534/63534.1304-4-34.txt"
+      "active": false,
+      "file": "archive/647.txt"
     },
     {
       "puzzle": "63534",
@@ -18736,8 +18736,8 @@
         "upstream_score": "1336/4/33"
       },
       "id": 650,
-      "active": true,
-      "file": "solutions/63534/63534.1336-4-33.txt"
+      "active": false,
+      "file": "archive/650.txt"
     },
     {
       "puzzle": "63534",
@@ -18823,8 +18823,8 @@
         "upstream_score": "1375/4/31"
       },
       "id": 653,
-      "active": true,
-      "file": "solutions/63534/63534.1375-4-31.txt"
+      "active": false,
+      "file": "archive/653.txt"
     },
     {
       "puzzle": "63534",
@@ -18881,8 +18881,8 @@
         "upstream_score": "1416/4/30"
       },
       "id": 655,
-      "active": true,
-      "file": "solutions/63534/63534.1416-4-30.txt"
+      "active": false,
+      "file": "archive/655.txt"
     },
     {
       "puzzle": "63534",
@@ -18910,8 +18910,8 @@
         "upstream_score": "1417/4/29"
       },
       "id": 656,
-      "active": true,
-      "file": "solutions/63534/63534.1417-4-29.txt"
+      "active": false,
+      "file": "archive/656.txt"
     },
     {
       "puzzle": "63534",
@@ -18939,8 +18939,8 @@
         "upstream_score": "1448/4/28"
       },
       "id": 657,
-      "active": true,
-      "file": "solutions/63534/63534.1448-4-28.txt"
+      "active": false,
+      "file": "archive/657.txt"
     },
     {
       "puzzle": "63534",
@@ -18968,8 +18968,8 @@
         "upstream_score": "1449/4/27"
       },
       "id": 658,
-      "active": true,
-      "file": "solutions/63534/63534.1449-4-27.txt"
+      "active": false,
+      "file": "archive/658.txt"
     },
     {
       "puzzle": "63534",
@@ -19084,8 +19084,8 @@
         "upstream_score": "1503/4/26"
       },
       "id": 662,
-      "active": true,
-      "file": "solutions/63534/63534.1503-4-26.txt"
+      "active": false,
+      "file": "archive/662.txt"
     },
     {
       "puzzle": "63534",
@@ -19229,8 +19229,8 @@
         "upstream_score": "1672/4/24"
       },
       "id": 667,
-      "active": true,
-      "file": "solutions/63534/63534.1672-4-24.txt"
+      "active": false,
+      "file": "archive/667.txt"
     },
     {
       "puzzle": "63534",
@@ -23549,6 +23549,39 @@
       "id": 815,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.200-9-121.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        1232,
+        4,
+        23
+      ],
+      "category": "normal",
+      "sha256": "f7feff680c472d6445032a94d6b770546d01a7970ebddd65b941151e72cb9a1e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1588166938..1588171937"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "author": "gregbartell",
+      "method": "ai",
+      "model": "gpt-6.2-astra",
+      "ancestry": "Based on 63534.1672-4-24 and 63534.1503-4-26 by LongingForRest, Hersmunch.",
+      "source": {
+        "pr": 7,
+        "head": "f83af5d78e06121d5be8dd34a91281ea26a91b09",
+        "submitter": "gregbartell"
+      },
+      "id": 816,
+      "active": true,
+      "file": "solutions/63534/63534.1232-4-23.txt"
     }
   ],
   "upstream": {
