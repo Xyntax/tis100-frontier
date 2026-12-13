@@ -25210,6 +25210,42 @@
       "id": 861,
       "active": true,
       "file": "solutions/62711/62711.320-8-103-c.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        322,
+        8,
+        103
+      ],
+      "category": "normal",
+      "sha256": "1969ed9f14e3320bca8571efd00f5ca35c17f4748b79d2d95376ed0706416b83",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "182363676..182368675"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "trevdak / Hersmunch / Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Paired register banks with explicit output ownership and overlapping query preparation.",
+      "based_on": [
+        577
+      ],
+      "source": {
+        "pr": 53,
+        "head": "a4d5498150e96368955ff08f57e86d407c1af050",
+        "submitter": "gregbartell"
+      },
+      "id": 862,
+      "active": true,
+      "file": "solutions/62711/62711.322-8-103.txt"
     }
   ],
   "upstream": {
