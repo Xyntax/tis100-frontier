@@ -25174,6 +25174,42 @@
       "id": 860,
       "active": true,
       "file": "solutions/62711/62711.325-8-102.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        320,
+        8,
+        103
+      ],
+      "category": "c",
+      "sha256": "557c1a9cd113bb929551bce0402f11e22f23efb92f1aeb174f5afac0d171eeb7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1331840405..1331845404"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5892,
+        "ran": 6000,
+        "first_failure": 10
+      },
+      "credits": "trevdak / Hersmunch / Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Startup counter variant of the paired register bank. Known to fail generated seed 102500009. Submitted for /c.",
+      "based_on": [
+        577
+      ],
+      "source": {
+        "pr": 52,
+        "head": "00135e9da0c3a0078598178853ad89e0d83ab45d",
+        "submitter": "gregbartell"
+      },
+      "id": 861,
+      "active": true,
+      "file": "solutions/62711/62711.320-8-103-c.txt"
     }
   ],
   "upstream": {
