@@ -6,7 +6,8 @@
 
 | Cycles / nodes / instructions and author | Method | Model | Ancestry | ID |
 |---|---|---|---|---|
-| [📄 **215**/9/84 Brian142857/LongingForRest/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.215-9-84.txt) | ai |  |  | 732 |
+| [📄 **200**/9/121 gregbartell](../solutions/UNKNOWN/UNKNOWN.200-9-121.txt) | ai | gpt-6.2-astra | Based on UNKNOWN.215-9-84 by LongingForRest, Brian142857, Hersmunch, Sol-6.1. | 815 |
+| [📄 215/9/84 Brian142857/LongingForRest/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.215-9-84.txt) | ai |  |  | 732 |
 | [📄 217/9/83 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.217-9-83.txt) | ai |  |  | 733 |
 | [📄 235/9/74 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.235-9-74.txt) |  |  |  | 738 |
 | [📄 236/9/71 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.236-9-71.txt) |  |  |  | 739 |

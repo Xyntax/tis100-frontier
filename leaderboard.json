@@ -23516,6 +23516,39 @@
       "id": 814,
       "active": true,
       "file": "solutions/42656/42656.179-9-84.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        200,
+        9,
+        121
+      ],
+      "category": "normal",
+      "sha256": "ba688039a2702e664ef1c3fbd5e85d8c00962e49f29ee6fa25af2f992c3b31d8",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "862377473..862382472"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "author": "gregbartell",
+      "method": "ai",
+      "model": "gpt-6.2-astra",
+      "ancestry": "Based on UNKNOWN.215-9-84 by LongingForRest, Brian142857, Hersmunch, Sol-6.1.",
+      "source": {
+        "pr": 6,
+        "head": "419c9571183fc730b514c30950b847b3e401c31f",
+        "submitter": "gregbartell"
+      },
+      "id": 815,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.200-9-121.txt"
     }
   ],
   "upstream": {
