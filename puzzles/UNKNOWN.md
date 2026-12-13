@@ -18,6 +18,7 @@
 | [📄 245/8/65 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.245-8-65.txt) |  |  |  |  |  | 745 |
 | [📄 247/8/62 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.247-8-62.txt) |  |  |  |  |  | 748 |
 | [📄 249/8/61 Brian142857 / LongingForRest / Hersmunch / easone / Astra 6](../solutions/UNKNOWN/UNKNOWN.249-8-61.txt) | ai | gpt-6-astra | [247/8/62](../solutions/UNKNOWN/UNKNOWN.247-8-62.txt)<br>[380/4/32](../solutions/UNKNOWN/UNKNOWN.380-4-32.txt)<br>[394/4/31](../solutions/UNKNOWN/UNKNOWN.394-4-31.txt) | Alternating branching quantizers. Uses the generator&#x27;s minimum initial run length of two. | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/55) | 864 |
+| [📄 250/8/59 Brian142857 / LongingForRest / Hersmunch / easone / Astra 6](../solutions/UNKNOWN/UNKNOWN.250-8-59.txt) | ai | gpt-6-astra | [247/8/62](../solutions/UNKNOWN/UNKNOWN.247-8-62.txt)<br>[380/4/32](../solutions/UNKNOWN/UNKNOWN.380-4-32.txt)<br>[394/4/31](../solutions/UNKNOWN/UNKNOWN.394-4-31.txt) | Saturating quantizers. Uses the generator&#x27;s minimum initial run length of two. | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/56) | 865 |
 | [📄 263/8/58 LongingForRest](../solutions/UNKNOWN/UNKNOWN.263-8-58.txt) |  |  |  |  |  | 751 |
 | [📄 266/8/57 LongingForRest](../solutions/UNKNOWN/UNKNOWN.266-8-57.txt) |  |  |  |  |  | 753 |
 | [📄 274/8/48 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.274-8-48.txt) |  |  |  |  |  | 757 |

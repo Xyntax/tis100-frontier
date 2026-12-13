@@ -25320,6 +25320,44 @@
       "id": 864,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.249-8-61.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        250,
+        8,
+        59
+      ],
+      "category": "normal",
+      "sha256": "02116e2e98583adfc18c48a8ca28e9242af49e25440b914905defb9803c6005b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1556095528..1556100527"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Brian142857 / LongingForRest / Hersmunch / easone / Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Saturating quantizers. Uses the generator's minimum initial run length of two.",
+      "based_on": [
+        748,
+        795,
+        796
+      ],
+      "source": {
+        "pr": 56,
+        "head": "9dd7f0e9a4fb3487d5f5e480e9102dc05bb349ec",
+        "submitter": "gregbartell"
+      },
+      "id": 865,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.250-8-59.txt"
     }
   ],
   "upstream": {
