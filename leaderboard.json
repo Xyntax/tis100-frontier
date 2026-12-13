@@ -24466,6 +24466,42 @@
       "id": 840,
       "active": true,
       "file": "solutions/42656/42656.171-9-111.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        364,
+        6,
+        14
+      ],
+      "category": "normal",
+      "sha256": "8470cbbd3baec812005daeb03b6d3758997869f75987288c8c580ce47f7c777a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1144852704..1144857703"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "jpgrossman / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Based on 21340.296-6-15 by jpgrossman. Also studied 303/6/14/c by LowLevel-.",
+      "based_on": [
+        46
+      ],
+      "source": {
+        "pr": 33,
+        "head": "004311883c607a07768513540b3f456b7d3b9a8c",
+        "submitter": "gregbartell"
+      },
+      "id": 841,
+      "active": true,
+      "file": "solutions/21340/21340.364-6-14.txt"
     }
   ],
   "upstream": {
