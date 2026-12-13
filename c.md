@@ -16,7 +16,7 @@
 | [SIGNAL PATTERN DETECTOR](puzzles/40196.md) | [📄 **115**/4/47 easone/LongingForRest](solutions/40196/40196.115-4-47-c.txt) | [📄 115/**4**/47 easone/LongingForRest](solutions/40196/40196.115-4-47-c.txt)<br>[📄 151/**4**/16 Brian142857](solutions/40196/40196.151-4-16-c.txt) | [📄 151/4/**16** Brian142857](solutions/40196/40196.151-4-16-c.txt) |
 | [SEQUENCE PEAK DETECTOR](puzzles/41427.md) | [📄 **576**/4/22 Brian142857](solutions/41427/41427.576-4-22-c.txt) | [📄 576/**4**/22 Brian142857](solutions/41427/41427.576-4-22-c.txt) | [📄 576/4/**22** Brian142857](solutions/41427/41427.576-4-22-c.txt) |
 | [SEQUENCE REVERSER](puzzles/42656.md) | [📄 **163**/9/78 Amitai/LongingForRest](solutions/42656/42656.163-9-78-c.txt) | [📄 240/**3**/38 LowLevel-/LongingForRest/easone](solutions/42656/42656.240-3-38-c.txt)<br>[📄 293/**3**/12 LongingForRest](solutions/42656/42656.293-3-12-c.txt) | [📄 293/3/**12** LongingForRest](solutions/42656/42656.293-3-12-c.txt) |
-| [SIGNAL MULTIPLIER](puzzles/43786.md) | [📄 **229**/9/70 easone](solutions/43786/43786.229-9-70-c.txt) | [📄 229/**9**/70 easone](solutions/43786/43786.229-9-70-c.txt) | [📄 229/9/**70** easone](solutions/43786/43786.229-9-70-c.txt) |
+| [SIGNAL MULTIPLIER](puzzles/43786.md) |  |  |  |
 | [IMAGE TEST PATTERN 1](puzzles/50370.md) |  |  |  |
 | [IMAGE TEST PATTERN 2](puzzles/51781.md) |  |  |  |
 | [EXPOSURE MASK VIEWER](puzzles/52544.md) | [📄 **501**/10/92 LongingForRest/biggiemac42](solutions/52544/52544.501-10-92-c.txt)<br>[📄 **501**/11/91 LongingForRest/biggiemac42](solutions/52544/52544.501-11-91-c.txt) | [📄 553/**4**/44 LongingForRest](solutions/52544/52544.553-4-44-c.txt) | [📄 511/7/**42** biggiemac42/LongingForRest/Hersmunch](solutions/52544/52544.511-7-42-c.txt) |

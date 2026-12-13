@@ -10590,8 +10590,8 @@
         "upstream_score": "229/9/70/c"
       },
       "id": 365,
-      "active": true,
-      "file": "solutions/43786/43786.229-9-70-c.txt"
+      "active": false,
+      "file": "archive/365.txt"
     },
     {
       "puzzle": "43786",
@@ -24933,6 +24933,39 @@
       "id": 853,
       "active": true,
       "file": "solutions/42656/42656.180-9-83.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        215,
+        8,
+        70
+      ],
+      "category": "normal",
+      "sha256": "3de1ccd0e2c66e2f4c883ca62b7ab9822dc932949499914febbb9be87085eb01",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "777829682..777834681"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Astra 6",
+      "method": "ai",
+      "model": "gpt-6-astra",
+      "ancestry": "Reversed arithmetic tables on both lanes. Architectural reference 198/8/73 by PocketLint2012, Hersmunch and easone.",
+      "source": {
+        "pr": 45,
+        "head": "dbd2ca59a71b95e36118a91f4bacea2e38978af5",
+        "submitter": "gregbartell"
+      },
+      "id": 854,
+      "active": true,
+      "file": "solutions/43786/43786.215-8-70.txt"
     }
   ],
   "upstream": {
