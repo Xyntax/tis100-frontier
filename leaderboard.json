@@ -24999,6 +24999,42 @@
       "id": 855,
       "active": true,
       "file": "solutions/43786/43786.206-8-71.txt"
+    },
+    {
+      "puzzle": "52544",
+      "score": [
+        510,
+        11,
+        143
+      ],
+      "category": "normal",
+      "sha256": "53011596e019c928074d7b7f4ac41c869ff7df66ca93cc16cd40eff159aa1660",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1941019510..1941024509"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5943,
+        "ran": 5943,
+        "first_failure": null
+      },
+      "credits": "LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Row reset variant in the local 510-cycle family, which builds on 515/6/33.",
+      "based_on": [
+        440
+      ],
+      "source": {
+        "pr": 47,
+        "head": "9a3496ba0c619b3094ab5a4ed96ef02ef70128d2",
+        "submitter": "gregbartell"
+      },
+      "id": 856,
+      "active": true,
+      "file": "solutions/52544/52544.510-11-143.txt"
     }
   ],
   "upstream": {
