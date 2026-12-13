@@ -24824,6 +24824,43 @@
       "id": 850,
       "active": true,
       "file": "solutions/22280/22280.266-6-14.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        209,
+        5,
+        12
+      ],
+      "category": "normal",
+      "sha256": "3b5a1f197664e4e859ca910e166e275dd4cb137253e1781ac4a8e71aaaf04f2d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "779272130..779277129"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "easone / LongingForRest / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Uses easone's count feedback and LongingForRest's reset through node 8, with an external supply.",
+      "based_on": [
+        130,
+        134
+      ],
+      "source": {
+        "pr": 42,
+        "head": "9c286562a32a5e257e05e73b5f5e27a938798626",
+        "submitter": "gregbartell"
+      },
+      "id": 851,
+      "active": true,
+      "file": "solutions/31904/31904.209-5-12.txt"
     }
   ],
   "upstream": {
