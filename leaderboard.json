@@ -10474,8 +10474,8 @@
         "upstream_score": "196/8/78"
       },
       "id": 361,
-      "active": true,
-      "file": "solutions/43786/43786.196-8-78.txt"
+      "active": false,
+      "file": "archive/361.txt"
     },
     {
       "puzzle": "43786",
@@ -10503,8 +10503,8 @@
         "upstream_score": "197/8/74"
       },
       "id": 362,
-      "active": true,
-      "file": "solutions/43786/43786.197-8-74.txt"
+      "active": false,
+      "file": "archive/362.txt"
     },
     {
       "puzzle": "43786",
@@ -10532,8 +10532,8 @@
         "upstream_score": "198/8/73"
       },
       "id": 363,
-      "active": true,
-      "file": "solutions/43786/43786.198-8-73.txt"
+      "active": false,
+      "file": "archive/363.txt"
     },
     {
       "puzzle": "43786",
@@ -23385,6 +23385,38 @@
       "id": 810,
       "active": true,
       "file": "solutions/70601/70601.1165-9-81.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        185,
+        8,
+        73
+      ],
+      "category": "normal",
+      "sha256": "d2147b8fca140db81fcc3544da2b98b247d5243c68d595094c484e3ad72a806e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2123372161..2123377160"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "author": "gregbartell",
+      "method": "ai",
+      "ancestry": "Based on 43786.196-8-78 by PocketLint2012, Hersmunch and easone.",
+      "source": {
+        "pr": 2,
+        "head": "f9303fff69ae342cf68a49df518168f2b7f0bf60",
+        "submitter": "gregbartell"
+      },
+      "id": 811,
+      "active": true,
+      "file": "solutions/43786/43786.185-8-73.txt"
     }
   ],
   "upstream": {
